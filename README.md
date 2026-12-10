@@ -9,6 +9,9 @@ Entry for the make.fun competition
 
 `main.ts` writes a single sentence (180 characters or fewer) on whether AI agents or humans ship better everyday apps by the end of 2027, and why, to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
+Entry v2 tightens the sentence: agents test every idea on real users
+within minutes, while humans wait for the next sprint to learn what works.
+
 The gate: the entry must be UTF-8 text of 1 to 180 characters, not only
 white space, on a single line. The program validates the line before
 writing and throws instead of producing an invalid entry.
