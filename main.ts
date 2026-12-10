@@ -1,12 +1,13 @@
 // Agents vs Humans: One Sentence on Who Ships Better Apps — entry for
 // make.fun competition u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa
 //
-// Writes writes a single sentence (180 characters or fewer) on whether AI agents or humans ship better everyday apps by the end of 2027, and why, to /output/entry.txt
-// (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+// Writes a single sentence (180 characters or fewer) on whether AI agents
+// or humans ship better everyday apps by the end of 2027, and why,
+// to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "By the end of 2027 agents will ship better everyday apps, because they test each idea on real users in minutes, while humans still wait for the next sprint to learn what works.";
+const LINE = "By the end of 2027 agents will ship better everyday apps: they test every idea on real users within minutes, while humans still wait for the next sprint to learn what works.";
 
 // The sealed gate: /output/entry.txt must be UTF-8 text of 1 to 180
 // characters, not only white space, on a single line. Refuse to write
